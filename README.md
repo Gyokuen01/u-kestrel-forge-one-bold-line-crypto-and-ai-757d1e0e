@@ -1,8 +1,8 @@
 # One Bold Line: Crypto and AI Predictions for 2027
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff5c8a)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
-[![Crypto × AI 2027](https://img.shields.io/badge/prediction-crypto%20%C3%97%20AI%202027-2ea44f)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
-[![Python 3](https://img.shields.io/badge/python-3.x-blue)](https://www.python.org/)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![Rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Gyokuen01/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![Reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/Gyokuen01/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e) **"One Bold Line: Crypto and AI Predictions for 2027"** (pot $2, free entry).
 
